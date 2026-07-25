@@ -389,9 +389,7 @@ View Repository →
 
 <div align="center">
 
-## 💭 Philosophy
 
-> *"Artificial Intelligence isn't about replacing people—it's about empowering them to solve bigger problems."*
 
 <img src="assets/footer.png" width="100%">
 
