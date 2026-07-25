@@ -282,6 +282,15 @@ View Repository →
 # 🏆 Certifications
 
 <img src="assets/certificates.png">
+</br>
+
+<img src="assets/database.png"
+
+>
+
+
+
+
 
 ### Highlights
 
