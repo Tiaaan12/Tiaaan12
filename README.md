@@ -2,7 +2,10 @@
 
 <img src="assets/banner.png" width="100%">
 
-<img src="https://media.giphy.com/media/LmNwrBhejkK9EFP504/giphy.gif" width="180">
+<p>
+  <img src="https://media.tenor.com/NOYF3f82b_gAAAAi/programmer.gif" width="120">
+</p>
+
 # 👋 Hi, I'm Christian Devera
 
 ### Artificial Intelligence • Machine Learning • Data Analytics • AI Automation
