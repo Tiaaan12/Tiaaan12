@@ -105,11 +105,11 @@ My goal is to create software that solves real-world problems through Artificial
 ### Data & ML
 
 - Pandas
-- NumPy
+- TensorFlow
 - Scikit-Learn
-- XGBoost
+- Pytorch
 - Matplotlib
-- Seaborn
+- Deep-Learning
 
 </td>
 
@@ -203,23 +203,23 @@ View Repository →
 
 <td width="50%">
 
-<img src="assets/automation.png">
+<img src="assets/dsa.png">
 
-### 🤖 AI Workflow Automation
+### 📦 E-Commerce Warehouse Management System
 
-Automation workflows powered by AI to simplify repetitive tasks and improve productivity.
+Desktop application for inventory, order, and warehouse management using Data Structures and Algorithms.
 
 **Tech**
 
-OpenAI
+Java
 
-Python
+Data Structures
 
-Automation
+Algorithms
 
-API Integration
+Max-Heap
 
-<a href="YOUR_REPOSITORY">
+<a href="https://github.com/Tiaaan12/E-commerce-Warehouse-System.git">
 
 View Repository →
 
@@ -284,9 +284,7 @@ View Repository →
 <img src="assets/certificates.png">
 </br>
 
-<img src="assets/database.png"
-
->
+<img src="assets/database.png">
 
 
 
