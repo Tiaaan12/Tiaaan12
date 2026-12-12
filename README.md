@@ -283,33 +283,6 @@ View Repository →
 
 ---
 
-# 🏆 Certifications
-
-<img src="assets/certificates.png">
-</br>
-
-<img src="assets/database.png">
-
-
-
-
-
-### Highlights
-
-✔ Machine Learning
-
-✔ Data Analytics
-
-✔ Python Programming
-
-✔ SQL
-
-✔ Artificial Intelligence
-
-✔ Java Development
-
----
-
 # 🎯 Current Goals
 
 ✅ Build production-ready AI applications
